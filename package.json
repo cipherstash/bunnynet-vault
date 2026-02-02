@@ -1,0 +1,23 @@
+{
+  "name": "bunny-poc",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "bun --watch index.ts",
+    "build": "bun build index.ts --target bun --outdir ./dist",
+    "start": "NODE_ENV=production bun dist/index.js",
+    "test": "bun test"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "@cipherstash/protect": "^10.4.0",
+    "@libsql/client": "^0.17.0",
+    "elysia": "^1.4.22"
+  }
+}
