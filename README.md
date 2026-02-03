@@ -2,7 +2,7 @@
 
 A proof-of-concept API that stores and retrieves sensitive data with **searchable encryption** using [CipherStash Protect](https://cipherstash.com) and a Bunny Edge Database (LibSQL/SQLite). Designed to run as a container on [Bunny's Magic Container Deployment](https://bunny.net/magic-containers/).
 
-All data is encrypted before it reaches the database. The encryption keys never leave the application layer, and the database only ever stores ciphertext. Despite full encryption at rest, the data remains queryable through CipherStash's searchable encryption primitives.
+All data is encrypted before it reaches the database. The encryption keys never leave the application layer, and the database only ever stores ciphertext. Despite full encryption in use, the data remains queryable through CipherStash's searchable encryption primitives.
 
 ## Architecture
 
