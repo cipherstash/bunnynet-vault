@@ -221,7 +221,7 @@ This is a proof-of-concept. The following should be addressed before production 
 - **Rate limiting:** No rate limiting is implemented. Add rate limiting to prevent brute-force attacks on the API key or key enumeration.
 - **Input validation:** Beyond basic presence checks, there is no input sanitization or length limiting.
 - **Transport security:** Ensure TLS termination is handled (Bunny's edge handles this for Magic Containers).
-- **Key management:** CipherStash credentials and the API key are passed as environment variables. Use a secrets manager in production.
+- **Key management:** CipherStash credentials and the API key are passed as environment variables. Use a secrets manager in production, like [Stash](https://cipherstash.com/stack/stash).
 
 ## Tech Stack
 
